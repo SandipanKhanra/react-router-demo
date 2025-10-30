@@ -17,6 +17,9 @@ const Navbar = () => {
       <NavLink style={navActiveStyles} to="/about">
         About
       </NavLink>
+      <NavLink style={navActiveStyles} to="/products">
+        Products
+      </NavLink>
     </nav>
   );
 };
